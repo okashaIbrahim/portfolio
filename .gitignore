@@ -7,3 +7,5 @@ assets/
 legacy/
 .claude/
 scripts/make_photos.py
+# CV stays local until its product names are cleared
+public/cv.pdf

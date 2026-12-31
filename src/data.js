@@ -6,7 +6,7 @@ export const PROFILE = {
   github: 'https://github.com/okashaIbrahim',
   facebook: 'https://www.facebook.com/share/1EDuXkfx52/',
   email: 'okashaebrahim@gmail.com',
-  cv: 'cv.pdf', // the file is public/cv.pdf
+  cv: '', // to show the button: put cv.pdf in public/ and write 'cv.pdf' here
   whatsapp: '201156047822', // country code first, no + or leading 0
 };
 
