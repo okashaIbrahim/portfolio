@@ -72,7 +72,7 @@ export default function App() {
 
         <Projects />
 
-        <Section id="certs" title="Certifications and courses">
+        <Section id="certs" title="Certifications and education">
           <div className="gridc">
             {CERTS.map((c, i) => (
               <Reveal className="mini-card" key={c.title} delay={i * 100}>
