@@ -2,7 +2,7 @@
 
 // A button or icon shows only when its value is filled in.
 export const PROFILE = {
-  linkedin: 'https://www.linkedin.com/in/okasha-ibrahim',
+  linkedin: 'https://www.linkedin.com/in/okasha-ibrahim-346342284',
   github: 'https://github.com/okashaIbrahim',
   facebook: 'https://www.facebook.com/share/1EDuXkfx52/',
   email: 'okashaebrahim@gmail.com',
