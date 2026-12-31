@@ -27,9 +27,9 @@ export default function Hero() {
           </h2>
           <p className="enter" style={{ '--delay': '400ms' }}>I test web, mobile and AI products, and I back my findings with numbers. In 2026 I reported 673 defects across five projects, including two AI products where I built test sets with known answers.</p>
           <div className="btns enter" style={{ '--delay': '500ms' }}>
-            {PROFILE.cv && <a className="btn fill" href={PROFILE.cv} download>Download CV</a>}
-            <button className="btn fill" onClick={() => document.getElementById('projects').scrollIntoView()}>View projects</button>
-            {PROFILE.email && <a className="btn line" href={`mailto:${PROFILE.email}`}>Let's talk</a>}
+            {PROFILE.cv && <a className="btn fill" href={PROFILE.cv} download="Okasha_Ibrahim_CV.pdf">Download CV</a>}
+            <button className="btn line" onClick={() => document.getElementById('projects').scrollIntoView()}>View projects</button>
+            {PROFILE.whatsapp && <a className="btn line" href={`https://wa.me/${PROFILE.whatsapp}`} target="_blank" rel="noopener noreferrer">Let's talk</a>}
           </div>
           <div className="enter" style={{ '--delay': '600ms' }}><Socials /></div>
         </div>

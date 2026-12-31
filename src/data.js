@@ -6,7 +6,8 @@ export const PROFILE = {
   github: 'https://github.com/okashaIbrahim',
   facebook: 'https://www.facebook.com/share/1EDuXkfx52/',
   email: 'okashaebrahim@gmail.com',
-  cv: '', // put cv.pdf in public/ and write 'cv.pdf' here
+  cv: 'cv.pdf', // the file is public/cv.pdf
+  whatsapp: '201156047822', // country code first, no + or leading 0
 };
 
 export const ROLES = ['QA Engineer', 'AI and LLM Tester', 'API Tester', 'Exploratory Tester'];
