@@ -1,0 +1,60 @@
+// All page content lives here. Every figure must match docs/numbers.md.
+
+// A button or icon shows only when its value is filled in.
+export const PROFILE = {
+  linkedin: 'https://www.linkedin.com/in/okasha-ibrahim',
+  github: 'https://github.com/okashaIbrahim',
+  facebook: 'https://www.facebook.com/share/1EDuXkfx52/',
+  email: 'okashaebrahim@gmail.com',
+  cv: '', // put cv.pdf in public/ and write 'cv.pdf' here
+};
+
+export const ROLES = ['QA Engineer', 'AI and LLM Tester', 'API Tester', 'Exploratory Tester'];
+
+export const NAV = [
+  ['about', 'About'], ['experience', 'Experience'], ['projects', 'Projects'],
+  ['certs', 'Certifications'], ['skills', 'Skills'], ['services', 'Services'],
+];
+
+export const STATS = [
+  { value: 673, label: 'defects reported across 5 projects' },
+  { value: 159, label: 'user stories tested, plus 10 features' },
+  { value: 2, label: 'junior testers mentored, one new to the field' },
+  { value: 2024, label: 'in QA since', plain: true },
+];
+
+export const JOBS = [
+  {
+    company: 'Algorithm', role: 'QA Engineer', when: 'Mar 2026 to present', now: true,
+    points: [
+      'Tested five products: an AI tax assistant, an AI face analysis app, a pharmacy system, a subscription platform and a consultation booking platform.',
+      'Reported 673 defects and tested 159 user stories plus 10 features, tracked in Azure DevOps and Jira.',
+      'Built AI test sets: 30 questions run in two session modes, and faces generated with known traits.',
+      'Took over a delivered pharmacy system and worked with the client and the developer on fixes. The client moved to it from the old system.',
+    ],
+  },
+  { company: 'Apex for IT Solutions', role: 'Software testing', when: 'Jan 2025 to Feb 2026', points: ['Manual and API testing in Agile and Scrum teams.'] },
+  { company: 'Computer Engine', role: 'Software testing', when: 'Oct 2024 to Dec 2024', points: ['Manual testing in an Agile team.'] },
+];
+
+export const CERTS = [
+  { title: 'ISTQB Foundation Level', when: 'Feb 2025', text: 'Software testing fundamentals.' },
+  { title: 'Generative AI', when: 'Feb 2026', text: 'Certificate in generative AI.' },
+  { title: 'JMeter performance testing', when: 'Course', text: 'Applied in the load testing practice project.' },
+];
+
+export const SKILLS = [
+  ...['Manual testing', 'Exploratory testing', 'Bug reporting', 'API testing', 'Postman', 'Swagger',
+    'AI and LLM testing', 'Azure DevOps', 'Jira', 'Agile and Scrum'].map((name) => ({ name, level: 'work' })),
+  { name: 'JMeter', level: 'prac' },
+  { name: 'Selenium, Java, TestNG', level: 'prac' },
+  { name: 'Playwright', level: 'learn' },
+];
+
+export const SERVICES = [
+  ['Web and mobile testing', 'Test execution, regression and fix verification for web and mobile products, with every defect reported with clear steps.'],
+  ['AI product testing', 'Question sets with known answers, behavior across long and short sessions, out-of-scope questions and token consumption.'],
+  ['Exploratory testing', 'Testing a system that has no specification or documentation, for example a handed-over product.'],
+  ['API testing', 'Checking requests and responses with Postman and Swagger.'],
+  ['Mentoring junior testers', 'Guiding new testers on test design and bug reports.'],
+];
