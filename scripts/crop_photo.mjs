@@ -13,6 +13,7 @@ const soft = await sharp(alpha, { raw }).blur(0.9).linear(2.2, -210).toColourspa
 for (let i = 0; i < alpha.length; i++) data[i * 4 + 3] = Math.min(alpha[i], soft[i]);
 
 await sharp(data, { raw: { width: info.width, height: info.height, channels: 4 } })
+  .flop() // mirror, so the pose turns toward the text
   .webp({ quality: 92, alphaQuality: 100 })
   .toFile('src/assets/photo.webp');
 console.log('src/assets/photo.webp written');
