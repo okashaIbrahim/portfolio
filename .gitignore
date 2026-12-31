@@ -2,9 +2,9 @@ node_modules/
 dist/
 # Private notes and source photos stay on this computer
 CLAUDE.md
-docs/
-assets/
-legacy/
+/docs/
+/assets/
+/legacy/
 .claude/
 scripts/make_photos.py
 # CV stays local until its product names are cleared
