@@ -147,8 +147,9 @@ section.s{padding:56px 0 8px}
 .key span{display:flex;align-items:center;gap:6px}
 .key i{width:9px;height:9px;border-radius:50%}
 
-footer{margin-top:56px;border-top:1px solid var(--line);padding:26px 0 44px;color:var(--muted);font-size:13px}
-footer p{margin:0 0 6px;max-width:82ch}
+footer{margin-top:56px;border-top:1px solid var(--line);padding:28px 20px 36px;text-align:center;color:var(--muted);font:500 16px "Comfortaa",var(--body);letter-spacing:.02em}
+footer p{margin:0}
+footer span{margin:0 4px}
 
 /* Detail sheet */
 .veil{position:fixed;inset:0;z-index:40;background:rgba(6,8,12,.75);display:flex;align-items:flex-start;justify-content:center;padding:5vh 16px;overflow-y:auto;animation:fade .25s both}

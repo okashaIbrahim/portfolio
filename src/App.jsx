@@ -104,10 +104,7 @@ export default function App() {
         </Section>
       </main>
       <footer id="contact">
-        <div className="wrap">
-          <p>Figures come from Azure DevOps and Jira exports for 2026. Project names are generalized.</p>
-          <p>Verified after fix means a defect I reported that reached "Verified" or "Fixed and verified". Rejected means the team closed it as not a defect.</p>
-        </div>
+        <p>Made with <span role="img" aria-label="love">❤️</span> by Okasha Ibrahim</p>
       </footer>
     </>
   );
